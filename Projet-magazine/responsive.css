@@ -1,0 +1,179 @@
+
+
+@media (max-width: 768px) {
+    /* Navigation */
+    .navbar {
+        padding: 15px 10px;
+        flex-wrap: wrap;
+    }
+    
+    .logo {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+    
+    .nav-menu {
+        gap: 15px;
+        font-size: 11px;
+    }
+    
+    .nav-menu a {
+        font-size: 11px;
+        letter-spacing: 0.5px;
+    }
+    
+   
+    .hero {
+        margin-top: 60px;
+        min-height: 70vh;
+        padding: 40px 20px;
+    }
+    
+    .hero-title {
+        font-size: 36px;
+        letter-spacing: 2px;
+        margin-bottom: 15px;
+    }
+    
+    .hero-slogan {
+        font-size: 16px;
+        letter-spacing: 1px;
+        margin-bottom: 10px;
+    }
+    
+    .hero-description {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+    
+    .btn-primary {
+        padding: 12px 30px;
+        font-size: 13px;
+    }
+    .articles-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .article-card .article-image {
+        height: 250px;
+    }
+    
+  
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+  
+    .about {
+        padding: 80px 0 60px;
+    }
+    
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .about-text {
+        padding-right: 0 !important;
+        padding-left: 0 !important;
+    }
+    
+    .about-text .section-title {
+        font-size: 36px;
+        text-align: center;
+    }
+    
+    .about-intro {
+        text-align: center;
+        font-size: 18px;
+    }
+    
+    .about-image {
+        height: 400px;
+        order: -1;
+    }
+    
+    .about-stats {
+        gap: 30px;
+        margin-top: 40px;
+        padding-top: 30px;
+    }
+    
+    .stat-number {
+        font-size: 36px;
+    }
+    
+   
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    
+    .newsletter-form {
+        flex-direction: column;
+    }
+    
+    
+    .article-header h1 {
+        font-size: 32px;
+    }
+    
+    .article-images-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .article-body p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    
+    .navbar {
+        padding: 12px 8px;
+    }
+    
+    .logo {
+        font-size: 14px;
+        letter-spacing: 0.5px;
+    }
+    
+    .nav-menu {
+        gap: 10px;
+        font-size: 9px;
+    }
+    
+    .nav-menu a {
+        font-size: 9px;
+        padding: 5px;
+    }
+    
+
+    .hero-title {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+    
+    .hero-slogan {
+        font-size: 14px;
+    }
+    
+    .hero-description {
+        font-size: 16px;
+    }
+    
+ 
+    .section-title {
+        font-size: 32px;
+    }
+    
+    .section-subtitle {
+        font-size: 16px;
+    }
+    
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
